@@ -1,0 +1,3 @@
+-  what to learn next [[tech to learn]]
+- datadog [[datadog]] 
+- 

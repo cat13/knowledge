@@ -1,0 +1,11 @@
+# Things to keep in mind
+
+- try restaurant close afternoon. it might not for tourists
+- in Paris by weekly ticket for subway, much cheaper. that ticket is always. The weekly Navigo travel pass is valid from 12:00 a.m. on Monday to 11:59 p.m. on Sunday and can be purchased from the Friday of the previous week. 
+
+
+##  place to visit
+
+- 1)Cassis - this is where the French go to vacation on the Mediterranean to avoid the tourists! It’s breathtaking, the multiple calanques (white limestone fjords), and the huge Cape Canaile on the magical Routes Des Crêtes. The town is built on a hill, and it provides for perfect views. 2) Marseille - you will see Nice recommended like 5 to 1 to Marseille, but I tell you, that is wrong! Marseille is as cool of a place as you can find. See the Le Cobussier unit de’ Habitation, air bnbs even have rooms for rent there! The trick of Marseille is knowing where to go. The train station Gare St Charles and le Vieux Port are both a bit seedy, the latter being the hangout spot; the former being most people’s first experience with Marseille. Definitely check out the vieux port, but don’t hang there as your trip! There are two areas you’re going to want to definitely go, one is Le Panier neighborhood, and the other is the beach area by the Statue if David (a replica of the one you know). The Prado circle provides good neighborhoods in every direction. The other thing in marseille to check out are their calanques, there is a National park there for them, a bus that rides out to them (last stop at the Uni) 3) Aix-en-Provence and the towns around. Aix is a social, college town that has all the access to high speed rails in all major directions. It’s town is great for walking around in the steps of many famous painters. Gordes, Luberon, there are a million perfect towns and lavender fields 4) Avingnon and Nimes - a Papal town and the birthplace of Denim, with a Roman Colosseum! Great towns around there too!
+
+- Peniscola (spain) is a beautiful coastal town between Valencia and Barcelona. Really nice clean beaches and lots of seafood restaurants. Check out Puerto Mar right on the water. Best seafood I’ve ever had, I still have dreams about it.
